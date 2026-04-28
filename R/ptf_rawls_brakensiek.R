@@ -1,12 +1,4 @@
-# ptf_rawls_brakensiek() lives in tidysoilwater already.
-# Re-exported here for completeness of the tidysoilptf API.
-# The implementation is in tidysoilwater::ptf_rawls_brakensiek.
-
-#' @rdname ptf_rawls_brakensiek_ptf
-#' @description
-#' Estimates Brooks-Corey soil hydraulic parameters. This function is a
-#' re-export of [tidysoilwater::ptf_rawls_brakensiek()], included here so
-#' the full PTF family is accessible from a single package.
-#' @export
-#' @importFrom tidysoilwater ptf_rawls_brakensiek
-NULL
+# ptf_rawls_brakensiek() currently lives in tidysoilwater.
+# Pending migration decision: move implementation here and deprecate in tidysoilwater,
+# or keep there and expose via tidysoilptf::ptf_rawls_brakensiek re-export.
+# Until decided, do not export from this package.
